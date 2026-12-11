@@ -46,52 +46,52 @@
           data-testid="lang-progress"
           x="0.00"
           y="0"
-          width="84.19"
+          width="84.64"
           height="8"
           fill="#A97BFF"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="84.19"
+          x="84.64"
           y="0"
-          width="52.83"
+          width="53.21"
           height="8"
           fill="#3178c6"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="137.02"
+          x="137.85"
           y="0"
-          width="39.70"
+          width="39.78"
           height="8"
           fill="#662D91"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="176.72"
+          x="177.63"
           y="0"
-          width="27.34"
-          height="8"
-          fill="#3572A5"
-        />
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="204.06"
-          y="0"
-          width="27.25"
+          width="27.29"
           height="8"
           fill="#f1e05a"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="231.31"
+          x="204.92"
           y="0"
-          width="18.69"
+          width="26.36"
+          height="8"
+          fill="#3572A5"
+        />
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="231.28"
+          y="0"
+          width="18.72"
           height="8"
           fill="#f34b7d"
         />
@@ -101,37 +101,37 @@
       <g transform="translate(0, 0)">
         <g class="stagger" style="animation-delay: 450ms">
           <circle cx="5" cy="6" r="5" fill="#A97BFF" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">Kotlin 33.67%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Kotlin 33.86%</text>
         </g>
       </g>
       <g transform="translate(0, 25)">
         <g class="stagger" style="animation-delay: 600ms">
           <circle cx="5" cy="6" r="5" fill="#3178c6" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 21.13%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 21.28%</text>
         </g>
       </g>
       <g transform="translate(0, 50)">
         <g class="stagger" style="animation-delay: 750ms">
           <circle cx="5" cy="6" r="5" fill="#662D91" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">BrightScript 15.88%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">BrightScript 15.91%</text>
         </g>
       </g>
       <g transform="translate(150, 0)">
         <g class="stagger" style="animation-delay: 450ms">
-          <circle cx="5" cy="6" r="5" fill="#3572A5" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">Python 10.94%</text>
+          <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 10.92%</text>
         </g>
       </g>
       <g transform="translate(150, 25)">
         <g class="stagger" style="animation-delay: 600ms">
-          <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 10.90%</text>
+          <circle cx="5" cy="6" r="5" fill="#3572A5" />
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">Python 10.54%</text>
         </g>
       </g>
       <g transform="translate(150, 50)">
         <g class="stagger" style="animation-delay: 750ms">
           <circle cx="5" cy="6" r="5" fill="#f34b7d" />
-          <text data-testid="lang-name" x="15" y="10" class="lang-name">C++ 7.47%</text>
+          <text data-testid="lang-name" x="15" y="10" class="lang-name">C++ 7.49%</text>
         </g>
       </g>
     </g>
