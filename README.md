@@ -12,7 +12,7 @@ Full-stack engineer. I build streaming apps for Android, Android TV, Fire TV and
 
 ## Stack
 
-**Mobile & TV** · Android, Android TV, Fire TV, Jetpack Compose, Compose for TV, Roku SceneGraph  
+**Mobile & TV** · Android, Android TV, Fire TV, iOS, Apple TV, Jetpack Compose, Compose for TV, Roku SceneGraph  
 **Video & ads** · Media3, Google IMA, Google Cast, Google Ad Manager, Amazon APS, Roku Ads Framework, PubMatic OpenWrap, header bidding, native and outstream video ad SDKs  
 **Analytics & engagement** · Firebase (Analytics, Crashlytics, FCM), Comscore, Conviva, Braze, Kochava, Datadog, audience data, push and consent management SDKs  
 **Android** · Coroutines, Navigation, Room, Retrofit, OkHttp, Moshi, Gson, Coil, Glide, Fresco, WorkManager, Koin, Timber, Google Maps, Login with Amazon  
