@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Priscila Apocalypse&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 4, Total Commits  : 6592, Total PRs: 1905, Total Issues: 11, Contributed to (last year): 19</desc>
+        <desc id="descId">Total Stars Earned: 4, Total Commits  : 6604, Total PRs: 1914, Total Issues: 11, Contributed to (last year): 19</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 99.98789387112622;
+        stroke-dashoffset: 99.98429720056707;
       }
     }
   
